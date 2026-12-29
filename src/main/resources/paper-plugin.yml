@@ -1,0 +1,14 @@
+name: ZenGUI
+version: "${version}"
+main: com.zenstudios.zengui.ZenGUIPlugin
+api-version: "1.21"
+description: Extensible inventory GUI creation and management platform for Paper, Purpur, and Folia servers
+authors:
+  - Zen Studios
+dependencies:
+  server:
+    ZenLib:
+      load: BEFORE
+      required: true
+      join-classpath: true
+# folia-supported is intentionally omitted until gameplay features are implemented and verified on Folia.
